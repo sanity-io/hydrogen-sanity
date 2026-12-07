@@ -33,7 +33,7 @@
     "@sanity/asset-utils": "^2.3.0",
     "@sanity/color-input": "^6.1.11",
     "@sanity/icons": "^5.4.0",
-    "@sanity/ui": "^3.5.5",
+    "@sanity/ui": "^4.4.14",
     "@sanity/vision": "^6.27.0",
     "lodash.get": "^4.4.2",
     "pluralize-esm": "^9.0.5",
