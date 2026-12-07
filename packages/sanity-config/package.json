@@ -33,8 +33,8 @@
     "@sanity/asset-utils": "^2.3.0",
     "@sanity/color-input": "^7.0.0",
     "@sanity/icons": "^5.2.1",
-    "@sanity/ui": "^3.2.0",
-    "@sanity/vision": "^6.6.0",
+    "@sanity/ui": "^4.4.14",
+    "@sanity/vision": "^6.27.0",
     "lodash.get": "^4.4.2",
     "pluralize-esm": "^9.0.5",
     "sanity-plugin-hotspot-array": "^5.0.11",
@@ -49,14 +49,14 @@
     "eslint": "^9.39.4",
     "react": "^19.2.8",
     "react-dom": "^19.2.8",
-    "sanity": "^6.6.0",
+    "sanity": "^6.27.0",
     "styled-components": "^6.4.4",
     "typescript": "^5.9.3"
   },
   "peerDependencies": {
     "react": "^19.2",
     "react-dom": "^19.2",
-    "sanity": "^6",
+    "sanity": "^6.27.0",
     "styled-components": "^6.1"
   },
   "engines": {

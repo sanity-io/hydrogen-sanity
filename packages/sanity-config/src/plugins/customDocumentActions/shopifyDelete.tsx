@@ -1,6 +1,7 @@
 import {useState} from 'react'
 import {TrashIcon} from '@sanity/icons/Trash'
-import {Stack, Text, useToast} from '@sanity/ui'
+import {Stack, Text} from '@sanity/ui'
+import {useToast} from '@sanity/ui/toast'
 import {
   type DocumentActionDescription,
   type DocumentActionConfirmDialogProps,
@@ -34,7 +35,7 @@ export default (props: ShopifyDocumentActionProps): DocumentActionDescription | 
   if (type === 'product') {
     dialog = {
       message: (
-        <Stack space={4}>
+        <Stack gap={4}>
           <Text>Delete the current product and all associated variants in your dataset.</Text>
           <Text weight="medium">No content on Shopify will be deleted.</Text>
         </Stack>
@@ -96,7 +97,7 @@ export default (props: ShopifyDocumentActionProps): DocumentActionDescription | 
   if (type === 'collection') {
     dialog = {
       message: (
-        <Stack space={4}>
+        <Stack gap={4}>
           <Text>Delete the current collection in your dataset.</Text>
           <Text weight="medium">No content on Shopify will be deleted.</Text>
         </Stack>

@@ -16,7 +16,7 @@
     "@repo/sanity-config": "workspace:*",
     "react": "^19.2.8",
     "react-dom": "^19.2.8",
-    "sanity": "^6.6.0",
+    "sanity": "^6.27.0",
     "styled-components": "^6.4.4"
   },
   "devDependencies": {
