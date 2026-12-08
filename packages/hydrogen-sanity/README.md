@@ -170,7 +170,7 @@ Learn more about [Sanity's JavaScript client configuration](https://www.sanity.i
 Update your environment variables with settings from your Sanity project.
 
 - Copy these from [sanity.io/manage](https://sanity.io/manage).
-- Or run `npx sanity@latest init --env` to fill the minimum required values from a new or existing project.
+- Or run `npm create sanity@latest -- --env` to fill the minimum required values from a new or existing project.
 
 ```sh
 # Project ID
