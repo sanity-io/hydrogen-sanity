@@ -31,7 +31,7 @@
   },
   "dependencies": {
     "@sanity/asset-utils": "^2.3.0",
-    "@sanity/color-input": "^6.0.20",
+    "@sanity/color-input": "^7.0.1",
     "@sanity/icons": "^5.2.1",
     "@sanity/ui": "^3.2.0",
     "@sanity/vision": "^6.6.0",
