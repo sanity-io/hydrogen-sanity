@@ -42,7 +42,7 @@
   },
   "devDependencies": {
     "@portabletext/types": "^4.0.2",
-    "@sanity/eslint-config-studio": "^6.0.0",
+    "@sanity/eslint-config-studio": "^7.0.0",
     "@sanity/pkg-utils": "^10.7.0",
     "@types/lodash.get": "^4.4.9",
     "@types/react": "^19.2.17",
